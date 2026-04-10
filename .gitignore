@@ -1,0 +1,10 @@
+# Compiled files
+*.o
+golf-tracker
+
+# Data files
+*.dat
+
+# Editor files
+*~
+*.swp
