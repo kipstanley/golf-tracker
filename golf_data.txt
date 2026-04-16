@@ -1,0 +1,2 @@
+04/15/2026,hampden,80,10,5,6,left,37,left
+04/15/2026,hampden,85,10,5,5,left,38,left
